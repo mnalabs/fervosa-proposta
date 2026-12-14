@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Gestió de residus orgànics · Fervosa</title>
+<meta name="description" content="Recollim i tractem fems, subproductes agroalimentaris, biosòlids i restes vegetals a la planta de compostatge de Manlleu.">
+<link rel="alternate" hreflang="ca" href="residus.html">
+<link rel="alternate" hreflang="es" href="es/residus.html">
+<link rel="alternate" hreflang="en" href="en/residus.html">
+<link rel="alternate" hreflang="fr" href="fr/residus.html">
+<link rel="icon" href="img/favicon.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="gnav">
+  <div class="gnav-in">
+    <a href="index.html" class="gnav-logo" aria-label="Fervosa, inici"><img src="img/logo.png" alt="Fervosa" width="98" height="24"></a>
+    <nav class="gnav-links" aria-label="Principal">
+      <a href="index.html">Inici</a>
+      <a href="productes.html">Productes</a>
+      <a href="preu.html">Preu i comanda</a>
+      <a href="residus.html" aria-current="page">Gestió de residus</a>
+      <a href="empresa.html">Empresa</a>
+      <a href="contacte.html">Contacte</a>
+    </nav>
+    <details class="lang">
+      <summary aria-label="Idioma"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><circle cx="8" cy="8" r="6.4"/><path d="M1.6 8h12.8M8 1.6c1.8 1.8 2.6 4 2.6 6.4S9.8 12.6 8 14.4M8 1.6C6.2 3.4 5.4 5.6 5.4 8s.8 4.6 2.6 6.4"/></svg><span>CA</span></summary>
+      <div class="lang-list">
+        <a href="residus.html" hreflang="ca" lang="ca" aria-current="true">Català</a>
+        <a href="es/residus.html" hreflang="es" lang="es">Español</a>
+        <a href="en/residus.html" hreflang="en" lang="en">English</a>
+        <a href="fr/residus.html" hreflang="fr" lang="fr">Français</a>
+      </div>
+    </details>
+  </div>
+</header>
+
+<main>
+<section class="band band-page">
+  <video class="bg" src="video/residus.mp4" poster="video/residus.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
+  <div class="scrim"></div>
+  <div class="band-in">
+    <h1>Teniu residus orgànics?</h1>
+    <p>Els convertim en compost, amb totes les garanties.</p>
+    <div class="ctas"><a href="#valoracio" class="pill">Demana una valoració</a></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2 class="title-c">Per a qui genera matèria orgànica.</h2>
+    <div class="who">
+      <div><h3>Explotacions ramaderes</h3><p>Fems i dejeccions.</p></div>
+      <div><h3>Indústria agroalimentària</h3><p>Subproductes orgànics.</p></div>
+      <div><h3>Depuradores</h3><p>Biosòlids d'EDAR.</p></div>
+      <div><h3>Jardineria i parcs</h3><p>Restes vegetals.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="proces">
+  <div class="wrap">
+    <h2 class="title-c">De residu a compost, pas a pas.</h2>
+    <div class="steps">
+      <div class="step"><p class="step-k">Entrada</p><h3>Recepció i control</h3><p>Caracteritzem cada entrada abans d'acceptar-la.</p></div>
+      <div class="step"><p class="step-k">Dia 1</p><h3>Mescla</h3><p>Homogeneïtzem amb material estructurant.</p></div>
+      <div class="step"><p class="step-k">4 setmanes</p><h3>Fase termòfila</h3><p>Sota coberta GORE, amb sondes de temperatura i oxigen. Higienització.</p></div>
+      <div class="step"><p class="step-k">2 setmanes</p><h3>Fase mesòfila</h3><p>Segon volteig i nova pila amb ventilació.</p></div>
+      <div class="step"><p class="step-k">Maduració</p><h3>Garbellat</h3><p>L'estructurant torna a l'inici del procés.</p></div>
+      <div class="step"><p class="step-k">Sortida</p><h3>Control de qualitat</h3><p>Analitzem el compost abans que surti de planta.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="cards-2">
+      <div class="card"><h3>Compostatge</h3><p>Tractament aeròbic sota coberta, amb control continu de temperatura i oxigen.</p></div>
+      <div class="card"><h3>Traçabilitat</h3><p>Cada entrada queda caracteritzada i registrada des que arriba fins que surt com a compost.</p></div>
+    </div>
+
+    <form class="lead" id="valoracio" novalidate>
+      <h2>Sol·licita una valoració.</h2>
+      <p class="lead-sub">El departament tècnic us respondrà en 48 hores feineres.</p>
+      <div class="row">
+        <label class="field"><span>Tipus de residu</span>
+          <select name="tipus" required>
+            <option value="">Tria'n un</option>
+            <option>Fems i dejeccions ramaderes</option>
+            <option>Subproductes agroalimentaris</option>
+            <option>Biosòlids d'EDAR</option>
+            <option>Restes vegetals</option>
+            <option>Altres</option>
+          </select>
+        </label>
+        <label class="field"><span>Volum aproximat (t/any)</span><input type="number" name="volum" min="1" inputmode="numeric" placeholder="Per exemple, 500"></label>
+      </div>
+      <div class="row">
+        <label class="field"><span>Empresa o explotació</span><input name="empresa" required autocomplete="organization"></label>
+        <label class="field"><span>Telèfon</span><input name="tel" type="tel" required autocomplete="tel"></label>
+      </div>
+      <label class="field"><span>Comentaris</span><textarea name="msg" rows="3" placeholder="Codi LER si el teniu, freqüència de recollida, ubicació…"></textarea></label>
+      <button class="pill pill-block" type="submit">Envia la sol·licitud</button>
+      <p class="form-ok" hidden>Rebut. Us trucarem en 48 hores feineres.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot-note">Maqueta de proposta. Les tarifes, les dosis i les zones de transport són d'exemple. Vídeos de Mixkit i fotos d'Unsplash.</p>
+    <div class="foot-cols">
+      <div><h4>Productes</h4><a href="productes.html#fervohumus">Fervohumus</a><a href="productes.html#fervo64">Fervo 64</a><a href="productes.html#fervo75">Fervo 75 Recebo</a><a href="productes.html#comparar">Comparar</a></div>
+      <div><h4>Comprar</h4><a href="preu.html">Calcula el preu</a><a href="preu.html">Fes una comanda</a><a href="productes.html#formats">Formats i lliurament</a></div>
+      <div><h4>Residus</h4><a href="residus.html">Gestió de residus</a><a href="residus.html#proces">El procés</a><a href="residus.html#valoracio">Demana una valoració</a></div>
+      <div><h4>Fervosa</h4><a href="empresa.html">Història</a><a href="contacte.html">Contacte</a><a href="contacte.html#arribar">Com arribar-hi</a></div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Fertilitzants Voltregà, S.A. · Manlleu</span>
+      <nav><a href="http://www.fervosa.com/avis-legal.php" target="_blank" rel="noopener">Avís legal</a><a href="http://www.fervosa.com/avis-legal.php#privacitat" target="_blank" rel="noopener">Privacitat</a></nav>
+    </div>
+  </div>
+</footer>
+
+<script src="site.js"></script>
+</body>
+</html>

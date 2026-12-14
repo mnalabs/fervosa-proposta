@@ -1,0 +1,15 @@
+﻿# Web publicada (llista blanca)
+*
+!*/
+!/.gitignore
+!/.nojekyll
+!/*.html
+!/style.css
+!/site.js
+!/img/*.jpg
+!/img/*.png
+!/video/*.mp4
+!/video/*.jpg
+!/es/*.html
+!/en/*.html
+!/fr/*.html

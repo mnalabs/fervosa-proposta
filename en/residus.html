@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Organic waste management · Fervosa</title>
+<meta name="description" content="We collect and treat manure, food-industry by-products, biosolids and green waste at our composting plant in Manlleu.">
+<link rel="alternate" hreflang="ca" href="../residus.html">
+<link rel="alternate" hreflang="es" href="../es/residus.html">
+<link rel="alternate" hreflang="en" href="../en/residus.html">
+<link rel="alternate" hreflang="fr" href="../fr/residus.html">
+<link rel="icon" href="../img/favicon.png" type="image/png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="gnav">
+  <div class="gnav-in">
+    <a href="index.html" class="gnav-logo" aria-label="Fervosa, home"><img src="../img/logo.png" alt="Fervosa" width="98" height="24"></a>
+    <nav class="gnav-links" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="productes.html">Products</a>
+      <a href="preu.html">Price & order</a>
+      <a href="residus.html" aria-current="page">Waste management</a>
+      <a href="empresa.html">Company</a>
+      <a href="contacte.html">Contact</a>
+    </nav>
+    <details class="lang">
+      <summary aria-label="Language"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><circle cx="8" cy="8" r="6.4"/><path d="M1.6 8h12.8M8 1.6c1.8 1.8 2.6 4 2.6 6.4S9.8 12.6 8 14.4M8 1.6C6.2 3.4 5.4 5.6 5.4 8s.8 4.6 2.6 6.4"/></svg><span>EN</span></summary>
+      <div class="lang-list">
+        <a href="../residus.html" hreflang="ca" lang="ca">Català</a>
+        <a href="../es/residus.html" hreflang="es" lang="es">Español</a>
+        <a href="../en/residus.html" hreflang="en" lang="en" aria-current="true">English</a>
+        <a href="../fr/residus.html" hreflang="fr" lang="fr">Français</a>
+      </div>
+    </details>
+  </div>
+</header>
+
+<main>
+<section class="band band-page">
+  <video class="bg" src="../video/residus.mp4" poster="../video/residus.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
+  <div class="scrim"></div>
+  <div class="band-in">
+    <h1>Do you have organic waste?</h1>
+    <p>We turn it into compost, with every guarantee.</p>
+    <div class="ctas"><a href="#valoracio" class="pill">Request an assessment</a></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2 class="title-c">For anyone who produces organic matter.</h2>
+    <div class="who">
+      <div><h3>Livestock farms</h3><p>Manure and slurry.</p></div>
+      <div><h3>Food industry</h3><p>Organic by-products.</p></div>
+      <div><h3>Wastewater treatment plants</h3><p>Sewage sludge.</p></div>
+      <div><h3>Landscaping and parks</h3><p>Green waste.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="proces">
+  <div class="wrap">
+    <h2 class="title-c">From waste to compost, step by step.</h2>
+    <div class="steps">
+      <div class="step"><p class="step-k">Intake</p><h3>Reception and checks</h3><p>We characterise every load before accepting it.</p></div>
+      <div class="step"><p class="step-k">Day 1</p><h3>Mixing</h3><p>We blend it with structuring material.</p></div>
+      <div class="step"><p class="step-k">4 weeks</p><h3>Thermophilic phase</h3><p>Under a GORE cover, with temperature and oxygen probes. Sanitisation.</p></div>
+      <div class="step"><p class="step-k">2 weeks</p><h3>Mesophilic phase</h3><p>Second turning and a new aerated pile.</p></div>
+      <div class="step"><p class="step-k">Maturation</p><h3>Screening</h3><p>The structuring material goes back to the start.</p></div>
+      <div class="step"><p class="step-k">Output</p><h3>Quality control</h3><p>We test the compost before it leaves the plant.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="cards-2">
+      <div class="card"><h3>Composting</h3><p>Aerobic treatment under cover, with continuous temperature and oxygen monitoring.</p></div>
+      <div class="card"><h3>Traceability</h3><p>Every load is characterised and recorded from arrival until it leaves as compost.</p></div>
+    </div>
+
+    <form class="lead" id="valoracio" novalidate>
+      <h2>Request an assessment.</h2>
+      <p class="lead-sub">Our technical team will reply within 48 working hours.</p>
+      <div class="row">
+        <label class="field"><span>Type of waste</span>
+          <select name="tipus" required>
+            <option value="">Choose one</option>
+            <option>Livestock manure and slurry</option>
+            <option>Food-industry by-products</option>
+            <option>Sewage sludge</option>
+            <option>Green waste</option>
+            <option>Other</option>
+          </select>
+        </label>
+        <label class="field"><span>Approximate volume (t/year)</span><input type="number" name="volum" min="1" inputmode="numeric" placeholder="For example, 500"></label>
+      </div>
+      <div class="row">
+        <label class="field"><span>Company or farm</span><input name="empresa" required autocomplete="organization"></label>
+        <label class="field"><span>Phone</span><input name="tel" type="tel" required autocomplete="tel"></label>
+      </div>
+      <label class="field"><span>Comments</span><textarea name="msg" rows="3" placeholder="EWC code if you have it, collection frequency, location…"></textarea></label>
+      <button class="pill pill-block" type="submit">Send request</button>
+      <p class="form-ok" hidden>Received. We'll call you within 48 working hours.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot-note">Proposal mock-up. Prices, application rates and delivery zones are examples. Videos from Mixkit and photos from Unsplash.</p>
+    <div class="foot-cols">
+      <div><h4>Products</h4><a href="productes.html#fervohumus">Fervohumus</a><a href="productes.html#fervo64">Fervo 64</a><a href="productes.html#fervo75">Fervo 75 Recebo</a><a href="productes.html#comparar">Compare</a></div>
+      <div><h4>Buy</h4><a href="preu.html">Get a price</a><a href="preu.html">Place an order</a><a href="productes.html#formats">Formats and delivery</a></div>
+      <div><h4>Waste</h4><a href="residus.html">Waste management</a><a href="residus.html#proces">The process</a><a href="residus.html#valoracio">Request an assessment</a></div>
+      <div><h4>Fervosa</h4><a href="empresa.html">History</a><a href="contacte.html">Contact</a><a href="contacte.html#arribar">Getting here</a></div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Fertilitzants Voltregà, S.A. · Manlleu</span>
+      <nav><a href="http://www.fervosa.com/avis-legal.php" target="_blank" rel="noopener">Legal notice</a><a href="http://www.fervosa.com/avis-legal.php#privacitat" target="_blank" rel="noopener">Privacy</a></nav>
+    </div>
+  </div>
+</footer>
+
+<script src="../site.js"></script>
+</body>
+</html>

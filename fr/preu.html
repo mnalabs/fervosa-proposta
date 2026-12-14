@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="fr" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Calculer le prix · Fervosa</title>
+<meta name="description" content="Calculez le prix du compost livraison comprise et envoyez votre commande. Fervohumus, Fervo 64 et Fervo 75, en vrac ou en big bag.">
+<link rel="alternate" hreflang="ca" href="../preu.html">
+<link rel="alternate" hreflang="es" href="../es/preu.html">
+<link rel="alternate" hreflang="en" href="../en/preu.html">
+<link rel="alternate" hreflang="fr" href="../fr/preu.html">
+<link rel="icon" href="../img/favicon.png" type="image/png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="page-buy">
+
+<header class="gnav">
+  <div class="gnav-in">
+    <a href="index.html" class="gnav-logo" aria-label="Fervosa, accueil"><img src="../img/logo.png" alt="Fervosa" width="98" height="24"></a>
+    <nav class="gnav-links" aria-label="Principal">
+      <a href="index.html">Accueil</a>
+      <a href="productes.html">Produits</a>
+      <a href="preu.html" aria-current="page">Prix et commande</a>
+      <a href="residus.html">Gestion des déchets</a>
+      <a href="empresa.html">Entreprise</a>
+      <a href="contacte.html">Contact</a>
+    </nav>
+    <details class="lang">
+      <summary aria-label="Langue"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><circle cx="8" cy="8" r="6.4"/><path d="M1.6 8h12.8M8 1.6c1.8 1.8 2.6 4 2.6 6.4S9.8 12.6 8 14.4M8 1.6C6.2 3.4 5.4 5.6 5.4 8s.8 4.6 2.6 6.4"/></svg><span>FR</span></summary>
+      <div class="lang-list">
+        <a href="../preu.html" hreflang="ca" lang="ca">Català</a>
+        <a href="../es/preu.html" hreflang="es" lang="es">Español</a>
+        <a href="../en/preu.html" hreflang="en" lang="en">English</a>
+        <a href="../fr/preu.html" hreflang="fr" lang="fr" aria-current="true">Français</a>
+      </div>
+    </details>
+  </div>
+</header>
+
+<main>
+<section class="buy-head">
+  <div class="wrap-wide">
+    <h1>Calculer le prix.</h1>
+    <p>Livraison comprise. Rien à payer en ligne.</p>
+  </div>
+</section>
+
+<div class="wrap-wide buy">
+  <!-- Columna esquerra: el producte triat (fixa a escriptori) -->
+  <aside class="buy-visual" aria-hidden="true">
+    <div class="vis">
+      <img id="visImg" src="../img/compost-ma.jpg" alt="">
+      <div class="vis-cap">
+        <p class="vis-tag" id="visTag">Agriculture biologique</p>
+        <h2 id="visName">Fervohumus</h2>
+        <p id="visDesc">Fumier, produits organiques et biomasse végétale structurante.</p>
+      </div>
+    </div>
+    <ul class="vis-facts">
+      <li><b>Camion benne</b>Jusqu'à 24 t par voyage</li>
+      <li><b>Big bag avec grue</b>Jusqu'à 22 par camion</li>
+      <li><b>Sans paiement</b>Confirmation par téléphone</li>
+    </ul>
+  </aside>
+
+  <!-- Columna dreta: les opcions -->
+  <form class="buy-steps" id="calc" novalidate>
+
+    <section class="opt">
+      <h2>Produit. <span>Lequel vous faut-il ?</span></h2>
+      <div class="cards" role="radiogroup" aria-label="Produit">
+        <label class="card-opt">
+          <input type="radio" name="product" value="fervohumus" checked>
+          <span class="co">
+            <img src="../img/compost-ma-mini.jpg" alt="" loading="lazy">
+            <span class="co-t"><b>Fervohumus</b><small>Agriculture biologique</small></span>
+            <span class="co-p" data-from="fervohumus"></span>
+          </span>
+        </label>
+        <label class="card-opt">
+          <input type="radio" name="product" value="fervo64">
+          <span class="co">
+            <img src="../img/piles-mini.jpg" alt="" loading="lazy">
+            <span class="co-t"><b>Fervo 64</b><small>Agriculture conventionnelle</small></span>
+            <span class="co-p" data-from="fervo64"></span>
+          </span>
+        </label>
+        <label class="card-opt">
+          <input type="radio" name="product" value="fervo75">
+          <span class="co">
+            <img src="../video/jardi.jpg" alt="" loading="lazy">
+            <span class="co-t"><b>Fervo 75 Recebo</b><small>Espaces verts et terrains de sport</small></span>
+            <span class="co-p" data-from="fervo75"></span>
+          </span>
+        </label>
+      </div>
+      <p class="opt-help"><a href="productes.html#comparar" class="more">Lequel choisir ?</a></p>
+    </section>
+
+    <section class="opt">
+      <h2>Format. <span>Comment le recevoir ?</span></h2>
+      <div class="cards cards-2" role="radiogroup" aria-label="Format">
+        <label class="card-opt">
+          <input type="radio" name="format" value="granel" checked>
+          <span class="co co-col">
+            <span class="co-t"><b>En vrac</b><small>Livré en camion benne. Le plus économique pour les grandes surfaces.</small></span>
+            <span class="co-p" id="pGranel"></span>
+          </span>
+        </label>
+        <label class="card-opt">
+          <input type="radio" name="format" value="bigbag">
+          <span class="co co-col">
+            <span class="co-t"><b>Big bag 1 m³</b><small>Sacs d'un mètre cube, déchargés à la grue.</small></span>
+            <span class="co-p" id="pBigbag"></span>
+          </span>
+        </label>
+      </div>
+    </section>
+
+    <section class="opt">
+      <h2>Quantité. <span>Combien vous en faut-il ?</span></h2>
+      <div class="seg" role="tablist" aria-label="Comment indiquer la quantité">
+        <button type="button" role="tab" aria-selected="true" data-mode="dose">Selon la culture</button>
+        <button type="button" role="tab" aria-selected="false" data-mode="manual">Je connais la quantité</button>
+      </div>
+
+      <div class="mode" data-panel="dose">
+        <p class="opt-label">Culture</p>
+        <div class="chips" id="crops" role="radiogroup" aria-label="Culture"></div>
+        <p class="opt-label">Surface</p>
+        <div class="stepper">
+          <button type="button" data-step="-1" aria-label="Moins d'hectares">−</button>
+          <label><input type="number" id="ha" min="0.5" step="0.5" value="5" inputmode="decimal" aria-label="Hectares"><span>ha</span></label>
+          <button type="button" data-step="1" aria-label="Plus d'hectares">+</button>
+        </div>
+        <div class="need" id="need"></div>
+      </div>
+
+      <div class="mode" data-panel="manual" hidden>
+        <p class="opt-label" id="qtyLabel">Tonnes</p>
+        <div class="stepper">
+          <button type="button" data-qstep="-1" aria-label="Moins">−</button>
+          <label><input type="number" id="qty" min="1" step="1" value="24" inputmode="numeric" aria-label="Quantité"><span id="qtyUnit">t</span></label>
+          <button type="button" data-qstep="1" aria-label="Plus">+</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="opt">
+      <h2>Livraison. <span>Où vous livrer ?</span></h2>
+      <div class="cards cards-2" role="radiogroup" aria-label="Livraison">
+        <label class="card-opt">
+          <input type="radio" name="delivery" value="truck" checked>
+          <span class="co co-col"><span class="co-t"><b>Livrez-moi</b><small>Livraison en camion sur l'exploitation.</small></span></span>
+        </label>
+        <label class="card-opt">
+          <input type="radio" name="delivery" value="pickup">
+          <span class="co co-col"><span class="co-t"><b>Je viens le chercher</b><small>À la plateforme de Manlleu. Sans frais de livraison.</small></span></span>
+        </label>
+      </div>
+      <div id="truckBox">
+        <label class="field field-top"><span>Comarque de livraison</span><select id="comarca"></select></label>
+        <p class="zone" id="zone"></p>
+      </div>
+    </section>
+
+    <section class="opt opt-sum" id="resum">
+      <h2>Récapitulatif.</h2>
+      <div class="sum-card">
+        <dl class="sum" id="sum"></dl>
+        <div class="sum-total-row"><span>Total indicatif</span><strong id="total">—</strong></div>
+        <p class="sum-iva">Prix HT. Tarifs d'exemple dans la maquette.</p>
+        <div class="sum-actions">
+          <button type="button" class="pill pill-block" id="toOrder">Commander</button>
+          <a class="pill pill-line pill-block" id="wa" target="_blank" rel="noopener">Envoyer par WhatsApp</a>
+        </div>
+        <p class="sum-note">Aucun paiement en ligne. Fervosa confirme la disponibilité, le prix final et le jour par téléphone.</p>
+      </div>
+    </section>
+  </form>
+</div>
+
+<!-- Barra fixa a baix amb el total -->
+<div class="buybar" id="buybar">
+  <div class="wrap-wide buybar-in">
+    <p class="buybar-what" id="barWhat"></p>
+    <div class="buybar-right">
+      <p class="buybar-total"><strong id="barTotal">—</strong><span>HT</span></p>
+      <a href="#resum" class="pill">Vérifier et commander</a>
+    </div>
+  </div>
+</div>
+
+<dialog class="order" id="order" aria-labelledby="orderTitle">
+  <form method="dialog" class="order-in" id="orderForm" novalidate>
+    <button class="close" value="cancel" aria-label="Fermer" formnovalidate>×</button>
+    <div class="order-step" data-step="1">
+      <h3 id="orderTitle">Confirmez la commande.</h3>
+      <div class="order-sum" id="orderSum"></div>
+      <div class="row">
+        <label class="field"><span>Nom et prénom</span><input name="nom" required autocomplete="name"></label>
+        <label class="field"><span>Téléphone</span><input name="tel" type="tel" required autocomplete="tel"></label>
+      </div>
+      <div class="row">
+        <label class="field"><span>Exploitation ou entreprise (facultatif)</span><input name="empresa" autocomplete="organization"></label>
+        <label class="field"><span>N° fiscal (facultatif)</span><input name="nif"></label>
+      </div>
+      <div class="row">
+        <label class="field"><span>Commune de livraison</span><input name="poblacio" required></label>
+        <label class="field"><span>Semaine souhaitée</span><select name="setmana" id="setmana"></select></label>
+      </div>
+      <p class="hint">Rien à payer maintenant. Fervosa confirme la disponibilité et le prix final par téléphone avant de programmer le camion.</p>
+      <button class="pill pill-block" type="submit" value="send">Envoyer la commande</button>
+    </div>
+    <div class="order-step" data-step="2" hidden>
+      <h3>Commande reçue.</h3>
+      <p class="order-ok">Référence <b id="ref"></b>. Nous vous appellerons pour confirmer le prix final et le jour de livraison.</p>
+      <button class="pill pill-block" value="done">D'accord</button>
+    </div>
+  </form>
+</dialog>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot-note">Maquette de proposition. Les tarifs, les doses et les zones de livraison sont donnés à titre d'exemple. Vidéos Mixkit et photos Unsplash.</p>
+    <div class="foot-cols">
+      <div><h4>Produits</h4><a href="productes.html#fervohumus">Fervohumus</a><a href="productes.html#fervo64">Fervo 64</a><a href="productes.html#fervo75">Fervo 75 Recebo</a><a href="productes.html#comparar">Comparer</a></div>
+      <div><h4>Acheter</h4><a href="preu.html">Calculer le prix</a><a href="preu.html">Passer commande</a><a href="productes.html#formats">Formats et livraison</a></div>
+      <div><h4>Déchets</h4><a href="residus.html">Gestion des déchets</a><a href="residus.html#proces">Le processus</a><a href="residus.html#valoracio">Demander une évaluation</a></div>
+      <div><h4>Fervosa</h4><a href="empresa.html">Histoire</a><a href="contacte.html">Contact</a><a href="contacte.html#arribar">Accès</a></div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Fertilitzants Voltregà, S.A. · Manlleu</span>
+      <nav><a href="http://www.fervosa.com/avis-legal.php" target="_blank" rel="noopener">Mentions légales</a><a href="http://www.fervosa.com/avis-legal.php#privacitat" target="_blank" rel="noopener">Confidentialité</a></nav>
+    </div>
+  </div>
+</footer>
+
+<script src="../site.js"></script>
+</body>
+</html>
